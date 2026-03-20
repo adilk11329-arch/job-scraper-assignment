@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Scrapy
+.scrapy/
+.cache/
+.scrapy_cache/
+
+# Selenium
+chromedriver
+geckodriver
+
+# Data files (keep structure, ignore generated files)
+data/raw/*.csv
+data/final/*.csv
+!data/raw/.gitkeep
+!data/final/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node (if using npm for frontend)
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+.jupyter
+*.ipynb
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.zip
+*.tar.gz
+.tmp/
+temp/
